@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /reset-password
+Disallow: /dashboard
+Disallow: /assistant
+Disallow: /crm
+Disallow: /projects
+Disallow: /finance
+Disallow: /marketing
+Disallow: /analytics
+Disallow: /documents
+Disallow: /team
+Disallow: /settings
